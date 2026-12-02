@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: Outfit, "Segoe UI", sans-serif;
+  --color-ink: #141210;
+  --color-ivory: #f3ecdf;
+  --color-copper: #9c4a32;
+  --color-line: rgba(243, 236, 223, 0.18);
+}
+
+html {
+  background: #100e0c;
+}
+
+body {
+  margin: 0;
+  background: #100e0c;
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100%;
+}
+
+button,
+a {
+  font: inherit;
+}
